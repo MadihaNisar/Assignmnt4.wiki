@@ -64,7 +64,9 @@ DDL is the abbreviation of Data Definition Language.It is used to create and mod
 * TRUNCATE....remove all records from a table including all space allocated for the records are removed
 * COMMENT.... add comments to data
 * RENAME.... rename an object
-##DML
+
+
+## DML
 DML is the abbreviation of data manipulation language.it is used to managing data in schema objects.Some eexamples are;
 * SELECT.... retreive data from aa database
 * INSERT.... insert data from a database
